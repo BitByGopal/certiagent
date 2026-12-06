@@ -23,7 +23,7 @@ if file:
     st.markdown(f"## Verdict: :{colour}[{out['verdict']}]") 
     st.write(out["explanation"])
 
-    c1, c2 = st.columns(2)
+    c1, c2 = st.columns(2) 
     c1.image(img, caption="Uploaded certificate", use_container_width=True)
     c2.image(out["ela_map"], caption=f"ELA map · score {out['forensics']['ela_score']} (threshold {out['forensics']['threshold']})", use_container_width=True)
 
