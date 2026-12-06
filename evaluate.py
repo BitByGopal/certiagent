@@ -19,7 +19,7 @@ for p in sorted(glob.glob("data/certificates/*.png")):
     if mode == "llm": time.sleep(12)   # stay under free-tier requests-per-minute
 df = pd.DataFrame(rows); df.to_csv(f"results_{mode}.csv", index=False)
 df["flagged"] = df.verdict != "GENUINE"
-fake = df.truth == "fake"
+fake = df.truth == "fake" 
 print("\n=== Summary (", mode, ") ===")
 print("Fakes caught      :", int((df.flagged & fake).sum()), "/", int(fake.sum()))
 print("Genuine flagged   :", int((df.flagged & ~fake).sum()), "/", int((~fake).sum()))
