@@ -24,7 +24,7 @@ def intake_node(s: State):     return intake.run(s["image"])
 def extract_node(s: State):    return extraction.run(s["ocr_text"], s.get("mode", "llm"))
 def registry_node(s: State):   return registry.run(s["fields"])
 def forensics_node(s: State):  return forensics.run(s["image"])
-def reasoning_node(s: State):
+def reasoning_node(s: State): 
     return reasoning.run(s["registry"], s["forensics"], s["ocr_confidence"], use_llm=s.get("mode", "llm") == "llm")
 
 
