@@ -15,7 +15,7 @@ def decide(registry: dict, forensics: dict, ocr_conf: float):
     if forensics["suspicious"]:
         evidence.append(f"ELA score {forensics['ela_score']} exceeds threshold {forensics['threshold']} (possible local edit).")
     if ocr_conf < LOW_OCR_CONFIDENCE:
-        evidence.append(f"Low OCR confidence ({ocr_conf}); fields may be misread.")
+        evidence.append(f"Low OCR confidence ({ocr_conf}); fields may be misread.") 
 
     if registry["status"] == "MATCH" and not forensics["suspicious"]:
         verdict = "GENUINE" if ocr_conf >= LOW_OCR_CONFIDENCE else "REVIEW"
