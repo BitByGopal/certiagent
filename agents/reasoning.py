@@ -25,7 +25,7 @@ def decide(registry: dict, forensics: dict, ocr_conf: float):
         verdict = "REVIEW"                       # mismatch may just be a bad scan
     else:
         verdict = "FAKE"
-    return verdict, evidence
+    return verdict, evidence 
 
 
 EXPLAIN = """You are the Reasoning Agent of a certificate verification system.
