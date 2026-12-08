@@ -11,7 +11,7 @@ def ela(image: Image.Image, quality: int = 90):
     buf = io.BytesIO(); img.save(buf, "JPEG", quality=quality); buf.seek(0)
     diff = np.asarray(ImageChops.difference(img, Image.open(buf).convert("RGB"))).astype(np.float32).mean(axis=2)
     h, w = diff.shape; b = 16
-    blocks = diff[: h // b * b, : w // b * b].reshape(h // b, b, w // b, b).mean(axis=(1, 3))
+    blocks = diff[: h // b * b, : w // b * b].reshape(h // b, b, w // b, b).mean(axis=(1, 3)) 
     active = blocks[blocks > 0.5]
     score = 0.0 if active.size < 20 else float(np.percentile(active, 99) / (np.median(active) + 1e-3))
     return score, diff
