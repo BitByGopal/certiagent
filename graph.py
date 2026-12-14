@@ -17,7 +17,7 @@ class State(TypedDict, total=False):
     ela_map: Any
     verdict: str
     evidence: list
-    explanation: str
+    explanation: str 
 
 
 def intake_node(s: State):     return intake.run(s["image"])
