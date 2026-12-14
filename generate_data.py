@@ -17,7 +17,7 @@ def font(bold: bool, serif: bool, size: int):
         for base in ["", "/usr/share/fonts/truetype/dejavu/", "C:/Windows/Fonts/", "/Library/Fonts/"]:
             try: return ImageFont.truetype(base + n, size)
             except OSError: pass
-    return ImageFont.load_default(size)
+    return ImageFont.load_default(size) 
 
 
 FIRST = ["Aarav","Vivaan","Aditya","Sai","Arjun","Reyansh","Krishna","Ishaan","Rohan","Kiran","Ananya","Diya","Priya","Sneha","Kavya",
