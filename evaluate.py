@@ -5,7 +5,7 @@ import sys, time, glob, json
 from pathlib import Path
 import pandas as pd
 from PIL import Image
-from graph import verify
+from graph import verify 
 
 mode = sys.argv[1] if len(sys.argv) > 1 else "rules"
 rows = []
