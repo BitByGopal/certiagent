@@ -21,7 +21,7 @@ if file:
         out = verify(img, mode)
     colour = {"GENUINE": "green", "FAKE": "red", "REVIEW": "orange"}[out["verdict"]]
     st.markdown(f"## Verdict: :{colour}[{out['verdict']}]") 
-    st.write(out["explanation"])
+    st.write(out["explanation"]) 
 
     c1, c2 = st.columns(2) 
     c1.image(img, caption="Uploaded certificate", use_container_width=True)
