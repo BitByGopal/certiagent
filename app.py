@@ -31,7 +31,7 @@ if file:
     with a:
         st.subheader("1 · Extraction")
         st.caption(f"mode: {out['extraction_mode']} · OCR confidence {out['ocr_confidence']}")
-        st.json(out["fields"])
+        st.json(out["fields"]) 
     with b:
         st.subheader("2 · Registry")
         st.metric("Status", out["registry"]["status"])
