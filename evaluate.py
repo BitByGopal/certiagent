@@ -10,7 +10,7 @@ from graph import verify
 mode = sys.argv[1] if len(sys.argv) > 1 else "rules"
 rows = []
 for p in sorted(glob.glob("data/certificates/*.png")):
-    label = Path(p).stem.split("_", 1)[1]
+    label = Path(p).stem.split("_", 1)[1] 
     t = time.time(); out = verify(Image.open(p), mode) 
     rows.append(dict(file=Path(p).name, kind=label, truth="genuine" if label == "genuine" else "fake",
                      verdict=out["verdict"], registry=out["registry"]["status"], ela=out["forensics"]["ela_score"],
