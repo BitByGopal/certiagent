@@ -25,7 +25,7 @@ FIRST = ["Aarav","Vivaan","Aditya","Sai","Arjun","Reyansh","Krishna","Ishaan","R
 LAST = ["Sharma","Reddy","Yadav","Kumar","Naidu","Verma","Gupta","Rao","Singh","Patel","Iyer","Nair","Das","Mishra","Choudhary","Joshi"]
 UNIS = ["Jharkhand State University", "Ranchi Institute of Technology", "Dhanbad College of Engineering"]
 PROGS = ["Bachelor of Technology", "Bachelor of Science", "Master of Computer Applications"]
-BG = (252, 249, 240); W, H = 1400, 990
+BG = (252, 249, 240); W, H = 1400, 990 
 
 
 def record(used):
